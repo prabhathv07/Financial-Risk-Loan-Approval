@@ -1,0 +1,4 @@
+# Downloaded from Kaggle; do not commit the dataset.
+Loan.csv
+__pycache__/
+.pytest_cache/
